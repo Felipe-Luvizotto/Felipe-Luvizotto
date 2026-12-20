@@ -12,6 +12,7 @@ Desenvolvedor de **automação e agentes de IA** na Dynamics Labs. Técnico em T
 
 ### 📌 Destaques
 
+- **[mcp-brasil](https://github.com/Felipe-Luvizotto/mcp-brasil)**: servidor MCP em TypeScript que dá ao Claude acesso a CEP, CNPJ (com validação do formato alfanumérico), feriados, DDD, bancos e municípios via BrasilAPI.
 - **[TCC – Previsão de enchentes](https://github.com/Felipe-Luvizotto/TCC-novo)**: ensemble de Random Forest, XGBoost e LSTM treinado com 40+ milhões de registros do INMET e da ANA, API em FastAPI e mapa interativo em React.
 - **[Detecção de fraudes](https://github.com/Felipe-Luvizotto/InteligenciaArtificialDeFraudes)**: notebook de Machine Learning em Python.
 - **[ApiSpringBoot](https://github.com/Felipe-Luvizotto/ApiSpringBoot)** e **[BaseCRUD_API](https://github.com/Felipe-Luvizotto/BaseCRUD_API)**: APIs REST em Java/Spring Boot e C#/SQL Server.
